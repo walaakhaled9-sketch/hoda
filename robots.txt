@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://exquisite-klepon-921d1c.netlify.app/sitemap.xml
